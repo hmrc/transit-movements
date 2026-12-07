@@ -16,7 +16,7 @@ object AppDependencies {
     "io.lemonlabs"            %% "scala-uri"                    % "4.0.3",
     "org.apache.pekko"        %% "pekko-slf4j"                  % pekkoVersion,
     "org.apache.pekko"        %% "pekko-connectors-xml"         % "1.3.0",
-    "uk.gov.hmrc"             %% "internal-auth-client-play-30" % "4.3.0",
+    "uk.gov.hmrc"             %% "internal-auth-client-play-30" % "4.4.0",
     "uk.gov.hmrc"             %% "crypto-json-play-30"          % "9.0.0",
     "org.apache.pekko"        %% "pekko-protobuf-v3"            % pekkoVersion,
     "org.apache.pekko"        %% "pekko-serialization-jackson"  % pekkoVersion,
