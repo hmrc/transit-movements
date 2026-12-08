@@ -8,7 +8,7 @@ ThisBuild / scalaVersion := "3.5.2"
 
 lazy val microservice = Project(appName, file("."))
   .enablePlugins(PlayScala, SbtDistributablesPlugin)
-  .disablePlugins(JUnitXmlReportPlugin) //Required to prevent https://github.com/scalatest/scalatest/issues/1427
+  .disablePlugins(JUnitXmlReportPlugin) // Required to prevent https://github.com/scalatest/scalatest/issues/1427
   .settings(
     libraryDependencies ++= AppDependencies.compile ++ AppDependencies.test,
     PlayKeys.playDefaultPort := 9520,
@@ -52,10 +52,10 @@ lazy val scalacSettings = Def.settings(
 
 // Scoverage exclusions and minimums
 lazy val scoverageSettings = Def.settings(
-  Test / parallelExecution := false,
+  Test / parallelExecution               := false,
   ScoverageKeys.coverageMinimumStmtTotal := 90,
-  ScoverageKeys.coverageFailOnMinimum := true,
-  ScoverageKeys.coverageHighlighting := true,
+  ScoverageKeys.coverageFailOnMinimum    := true,
+  ScoverageKeys.coverageHighlighting     := true,
   ScoverageKeys.coverageExcludedPackages := Seq(
     "<empty>",
     "Reverse.*",
